@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marudu Pandi K — Web Developer | Portfolio</title>
+<meta name="description" content="Marudu Pandi K, MCA 2026, Web Developer. HTML CSS JavaScript PHP MySQL. Live Job Application Tracker demo.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b1220;color:#e2e8f0;line-height:1.6}
+a{color:#38bdf8;text-decoration:none}.wrap{max-width:1040px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;background:rgba(11,18,32,.94);border-bottom:1px solid #1e293b;z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;color:#fff}.logo span{color:#38bdf8}.links{display:flex;gap:18px;flex-wrap:wrap}
+header{padding:72px 0 44px;text-align:center;background:radial-gradient(700px 320px at 50% 0,#12365e,transparent)}
+.badge{display:inline-block;background:#082f49;color:#7dd3fc;border:1px solid #0369a1;padding:5px 14px;border-radius:999px;font-size:13px;font-weight:700}
+h1{font-size:clamp(36px,7vw,58px);margin:16px 0 6px;color:#fff}.role{color:#38bdf8;font-size:clamp(18px,3.5vw,24px);font-weight:700;margin:0}
+.sub{color:#94a3b8;max-width:680px;margin:16px auto}.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.btn{background:#0284c7;color:#fff!important;padding:12px 22px;border-radius:10px;font-weight:700;border:1px solid #0284c7}
+.btn.ghost{background:transparent;color:#38bdf8!important;border-color:#334155}
+section{padding:44px 0}h2{color:#fff;font-size:30px;margin:0 0 6px}h2 span{color:#38bdf8}.lead{color:#94a3b8;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#111c30;border:1px solid #1e293b;border-radius:16px;padding:22px}.card h3{margin:0 0 8px;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:9px}.chip{background:#082f49;color:#bae6fd;border:1px solid #155e75;padding:7px 13px;border-radius:999px;font-size:14px;font-weight:600}
+.app{background:#0f1a2e;border:1px solid #1e3a5f;border-radius:20px;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.app-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.live{background:#052e16;color:#86efac;border:1px solid #166534;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin:18px 0}
+.stat{background:#111c30;border:1px solid #1e293b;border-radius:14px;padding:16px;text-align:center}.stat b{display:block;font-size:30px;color:#fff}.stat small{color:#94a3b8}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:16px 0}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #334155;background:#0b1220;color:#e2e8f0;font-size:15px}
+button{cursor:pointer;border:0;border-radius:10px;padding:12px 16px;font-weight:700;font-size:15px}
+.primary{background:#0284c7;color:#fff}.toolbar{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin:8px 0 16px}
+@media(max-width:600px){.toolbar{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:11px 8px;border-bottom:1px solid #1e293b;text-align:left}th{color:#7dd3fc}
+.pill{padding:3px 10px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap}
+.Applied{background:#082f49;color:#7dd3fc}.Interview{background:#422006;color:#fcd34d}.Offer{background:#052e16;color:#86efac}.Rejected{background:#450a0a;color:#fca5a5}
+.icon{background:#1e293b;color:#e2e8f0;padding:7px 10px;margin:2px;font-size:13px}.icon.del{background:#450a0a;color:#fca5a5}
+.empty{text-align:center;color:#94a3b8;padding:28px}.note{color:#94a3b8;font-size:14px}
+
+.lane-wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:start}
+@media(max-width:760px){.lane-wrap{grid-template-columns:1fr}}
+canvas#laneCanvas{width:100%;height:auto;border-radius:14px;border:1px solid #1e3a5f;background:#020617;display:block}
+.lane-controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.lane-controls button,.lane-controls label{background:#1e293b;color:#e2e8f0;padding:11px 16px;border-radius:10px;font-weight:700;cursor:pointer;font-size:15px}
+.lane-controls .primary{background:#0284c7;color:#fff}
+input[type=range]{accent-color:#38bdf8;padding:0}
+footer{border-top:1px solid #1e293b;padding:28px 0;text-align:center;color:#94a3b8}
+</style></head><body>
+<nav><div class="wrap"><div class="logo">Marudu<span>.</span></div><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#project">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<header><div class="wrap"><span class="badge">MCA 2026 • Immediate Joiner • Coimbatore / Relocate</span>
+<h1>Marudu Pandi K</h1><p class="role">Web Developer</p>
+<p class="sub">I build clean, responsive websites and dynamic web apps with HTML, CSS, JavaScript, PHP and MySQL. Try my live project below — it really works.</p>
+<div class="btns"><a class="btn" href="#project">▶ Try Live Project</a><a class="btn ghost" href="mailto:marudhuram4@gmail.com">Email Me</a><a class="btn ghost" href="https://www.linkedin.com/in/marudhu-pandi-k-673398341" target="_blank" rel="noopener">LinkedIn</a></div></div></header>
+
+<section id="about"><div class="wrap"><h2>About <span>Me</span></h2><p class="lead">Fresher developer, ready to start.</p><div class="grid">
+<div class="card"><h3>🎓 Education</h3><p>MCA (2026)<br>Rathinam Technical Campus, Coimbatore<br>CGPA 6.77</p><p>BCA (2022)<br>KSG College of Arts and Science<br>CGPA 6.5</p></div>
+<div class="card"><h3>📍 Based in</h3><p>Tiruppur, Tamil Nadu.<br>Looking for a Web Developer / Technical Support fresher role in Coimbatore. Open to relocate.</p></div>
+<div class="card"><h3>🚀 Projects</h3><p><b>1. Job Application Tracker</b> — dynamic CRUD web app (live demo below)</p><p><b>2. Road Lane Detection</b> — Python, OpenCV &amp; ML (live demo below)</p></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap"><h2>My <span>Skills</span></h2><p class="lead">Frontend + backend basics — full-stack foundation.</p>
+<div class="card"><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Power BI</span><span class="chip">Basic Python</span><span class="chip">Responsive Design</span><span class="chip">CRUD Apps</span></div>
+<p class="note">Certificate: Full Stack Web Development — Vario Technology (2023–2024)</p></div></div></section>
+
+<section id="project"><div class="wrap"><h2>Project 1: <span>Job Application Tracker</span></h2>
+<p class="lead">Dynamic full-stack-style demo in JavaScript — add, edit, delete, search and filter. Data saves in your browser (localStorage), refresh and it stays. In production, same CRUD connects to PHP + MySQL.</p>
+<div class="app"><div class="app-head"><h3 style="margin:0;color:#fff">💼 My Applications</h3><span class="live">● LIVE DEMO — try it</span></div>
+<div class="stats"><div class="stat"><b id="sTotal">0</b><small>Total</small></div><div class="stat"><b id="sApplied">0</b><small>Applied</small></div><div class="stat"><b id="sInterview">0</b><small>Interview</small></div><div class="stat"><b id="sOffer">0</b><small>Offer</small></div></div>
+<form id="jobForm"><input id="company" placeholder="Company name *" required><input id="role" placeholder="Role (e.g. Web Developer)" required><input id="location" placeholder="Location">
+<select id="status"><option>Applied</option><option>Interview</option><option>Offer</option><option>Rejected</option></select><input id="date" type="date">
+<button class="primary" id="submitBtn" type="submit">+ Add Application</button></form>
+<div class="toolbar"><input id="search" placeholder="🔍 Search company or role..."><select id="filter"><option value="">All Status</option><option>Applied</option><option>Interview</option><option>Offer</option><option>Rejected</option></select></div>
+<div style="overflow-x:auto"><table><thead><tr><th>Company</th><th>Role</th><th>Location</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead><tbody id="tbody"></tbody></table>
+<div class="empty" id="empty" style="display:none">No applications found. Add your first one above 👆</div></div>
+<p class="note">Features: Create • Read • Update • Delete • Live Search • Status Filter • Auto Stats • localStorage persistence<br><button class="icon" onclick="resetDemo()">↺ Reset sample data</button></p>
+</div></div></section>
+
+
+<section id="lane"><div class="wrap"><h2>Project 2: <span>Road Lane Detection</span></h2>
+<p class="lead">My academic project using <b>Python, OpenCV and Machine Learning</b> to detect road lane lines from images / video — edge detection, region of interest, and line detection to highlight the driving lane. Try the interactive browser demo below (JavaScript simulation of the same idea; original project runs in Python/OpenCV).</p>
+<div class="app"><div class="app-head"><h3 style="margin:0;color:#fff">🛣️ Lane Detection Demo</h3><span class="live">● LIVE DEMO — try it</span></div>
+<div class="lane-wrap" style="margin-top:16px">
+<div><canvas id="laneCanvas" width="720" height="450"></canvas>
+<div class="lane-controls">
+<button class="primary" id="lanePlay" type="button">▶ Play / Pause</button>
+<button id="laneToggle" type="button">Lane Lines: ON</button>
+<label for="laneUpload">📷 Upload Road Image</label><input id="laneUpload" type="file" accept="image/*" hidden>
+<button id="laneReset" type="button">↺ Reset Road</button>
+</div>
+<label class="note">Steering / curve <input id="laneCurve" type="range" min="-60" max="60" value="0"></label>
+</div>
+<div>
+<div class="card"><h3>How it works</h3><p>1. Capture road frame (image / video)<br>2. Grayscale + edge detection (Canny in OpenCV)<br>3. Select region of interest<br>4. Detect lines (Hough Transform)<br>5. Draw lane overlay &amp; guide the vehicle</p></div>
+<div class="card" style="margin-top:14px"><h3>Tech Used</h3><div class="chips"><span class="chip">Python</span><span class="chip">OpenCV</span><span class="chip">Machine Learning</span><span class="chip">Image Processing</span></div>
+<p class="note" id="laneStatus">Status: detecting lane lines…</p></div>
+</div></div>
+<p class="note">Upload your own road photo to see a lane-overlay simulation on it, or move the curve slider and watch detection follow the road.</p>
+</div></div></section>
+
+<section id="experience"><div class="wrap"><h2>Work <span>Experience</span></h2><p class="lead">Customer-facing experience, now moving into IT.</p>
+<div class="card"><h3>Tele Marketing Executive — JustDial, Coimbatore</h3><p>July 2026 – December 2026 (6 months)<br>Customer communication, explaining services, handling calls and follow-ups. Now starting my career in Web Development / Technical Support.</p></div></div></section>
+
+<section id="contact"><div class="wrap"><h2>Contact <span>Me</span></h2><p class="lead">Open to fresher Web Developer and Technical Support roles.</p><div class="grid">
+<div class="card"><h3>✉️ Email</h3><p><a href="mailto:marudhuram4@gmail.com">marudhuram4@gmail.com</a></p></div>
+<div class="card"><h3>💼 LinkedIn</h3><p><a href="https://www.linkedin.com/in/marudhu-pandi-k-673398341" target="_blank" rel="noopener">linkedin.com/in/marudhu-pandi-k</a></p></div>
+<div class="card"><h3>📍 Location</h3><p>Tiruppur, Tamil Nadu<br>Coimbatore preferred • Open to relocate • Night shift OK</p></div>
+</div></div></section>
+<footer><div class="wrap">© 2026 Marudu Pandi K • Built with HTML, CSS &amp; JavaScript • Deployed on Netlify</div></footer>
+<script>
+const KEY='marudu_job_tracker_v1';
+const sample=[{id:1,company:'Zoho',role:'Technical Support Engineer',location:'Coimbatore',status:'Applied',date:'2026-12-29'},{id:2,company:'Deloitte',role:'Analyst Trainee',location:'Chennai',status:'Applied',date:'2026-12-29'},{id:3,company:'Adhoc Softwares',role:'Front End Developer',location:'Coimbatore',status:'Applied',date:'2026-12-29'}];
+let jobs,editId=null;
+try{jobs=JSON.parse(localStorage.getItem(KEY))||null}catch(e){jobs=null}
+if(!Array.isArray(jobs)){jobs=sample;save()}
+function save(){localStorage.setItem(KEY,JSON.stringify(jobs))}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+ const q=document.getElementById('search').value.toLowerCase(),f=document.getElementById('filter').value;
+ const rows=jobs.filter(j=>(!f||j.status===f)&&((j.company+' '+j.role+' '+j.location).toLowerCase().includes(q)));
+ document.getElementById('tbody').innerHTML=rows.map(j=>`<tr><td><b>${esc(j.company)}</b></td><td>${esc(j.role)}</td><td>${esc(j.location||'-')}</td><td>${esc(j.date||'-')}</td><td><span class="pill ${esc(j.status)}">${esc(j.status)}</span></td><td><button class="icon" onclick="editJob(${j.id})">✏️ Edit</button><button class="icon del" onclick="delJob(${j.id})">🗑 Delete</button></td></tr>`).join('');
+ document.getElementById('empty').style.display=rows.length?'none':'block';
+ sTotal.textContent=jobs.length;sApplied.textContent=jobs.filter(j=>j.status==='Applied').length;
+ sInterview.textContent=jobs.filter(j=>j.status==='Interview').length;sOffer.textContent=jobs.filter(j=>j.status==='Offer').length;
+}
+document.getElementById('jobForm').addEventListener('submit',e=>{e.preventDefault();
+ const data={company:company.value.trim(),role:role.value.trim(),location:location.value.trim(),status:status.value,date:date.value};
+ if(!data.company||!data.role)return;
+ if(editId){Object.assign(jobs.find(j=>j.id===editId),data);editId=null;submitBtn.textContent='+ Add Application'}
+ else jobs.unshift({id:Date.now(),...data});
+ save();e.target.reset();render();});
+function editJob(id){const j=jobs.find(x=>x.id===id);if(!j)return;editId=id;company.value=j.company;role.value=j.role;location.value=j.location||'';status.value=j.status;date.value=j.date||'';submitBtn.textContent='💾 Save Changes'}
+function delJob(id){if(confirm('Delete this application?')){jobs=jobs.filter(j=>j.id!==id);save();render()}}
+function resetDemo(){if(confirm('Reset to sample data?')){jobs=JSON.parse(JSON.stringify(sample));save();render()}}
+document.getElementById('search').addEventListener('input',render);
+document.getElementById('filter').addEventListener('change',render);
+render();
+
+// ---- Project 2: Road Lane Detection demo (JS simulation; original: Python/OpenCV/ML) ----
+(function(){
+ const cv=document.getElementById('laneCanvas'); if(!cv) return;
+ const ctx=cv.getContext('2d'), W=cv.width, H=cv.height;
+ let playing=true, showLines=true, t=0, uploaded=null;
+ const curveEl=document.getElementById('laneCurve'), statusEl=document.getElementById('laneStatus');
+ function roadPath(offset){
+   const curve=+curveEl.value;
+   const horizon=H*0.42, bottom=H;
+   const cxTop=W/2+curve*2.2, cxBot=W/2+curve*0.4;
+   return {horizon,bottom,cxTop,cxBot,halfTop:55,halfBot:W*0.36};
+ }
+ function drawRoad(){
+   // sky + ground
+   const sky=ctx.createLinearGradient(0,0,0,H*0.45); sky.addColorStop(0,'#0ea5e9'); sky.addColorStop(1,'#bae6fd');
+   ctx.fillStyle=sky; ctx.fillRect(0,0,W,H*0.45);
+   ctx.fillStyle='#166534'; ctx.fillRect(0,H*0.45,W,H*0.55);
+   // sun + distant hills
+   ctx.fillStyle='#fde68a'; ctx.beginPath(); ctx.arc(W*0.82,H*0.14,30,0,7); ctx.fill();
+   ctx.fillStyle='#14532d'; ctx.beginPath(); ctx.moveTo(0,H*0.45); ctx.quadraticCurveTo(W*0.25,H*0.28,W*0.5,H*0.45); ctx.quadraticCurveTo(W*0.75,H*0.3,W,H*0.45); ctx.fill();
+   const r=roadPath();
+   // asphalt
+   ctx.fillStyle='#334155'; ctx.beginPath();
+   ctx.moveTo(r.cxTop-r.halfTop,r.horizon); ctx.lineTo(r.cxTop+r.halfTop,r.horizon);
+   ctx.lineTo(r.cxBot+r.halfBot,r.bottom); ctx.lineTo(r.cxBot-r.halfBot,r.bottom); ctx.closePath(); ctx.fill();
+   // moving centre dashes (perspective)
+   ctx.fillStyle='#f8fafc';
+   for(let i=0;i<9;i++){
+     let p=((i/9)+(t*0.012))%1; let y=r.horizon+Math.pow(p,1.8)*(r.bottom-r.horizon);
+     let cx=r.cxTop+(r.cxBot-r.cxTop)*p, w=2+p*10, h=4+p*34;
+     ctx.fillRect(cx-w/2,y,w,h);
+   }
+   if(showLines) drawLaneOverlay(r);
+ }
+ function laneLine(xTop,xBot,r,color){
+   ctx.strokeStyle=color; ctx.lineWidth=7; ctx.lineCap='round';
+   ctx.shadowColor=color; ctx.shadowBlur=14;
+   ctx.beginPath(); ctx.moveTo(xTop,r.horizon+4); ctx.lineTo(xBot,r.bottom-4); ctx.stroke();
+   ctx.shadowBlur=0;
+ }
+ function drawLaneOverlay(r){
+   // translucent lane area
+   ctx.fillStyle='rgba(34,197,94,0.22)'; ctx.beginPath();
+   ctx.moveTo(r.cxTop-r.halfTop,r.horizon); ctx.lineTo(r.cxTop+r.halfTop,r.horizon);
+   ctx.lineTo(r.cxBot+r.halfBot,r.bottom); ctx.lineTo(r.cxBot-r.halfBot,r.bottom); ctx.closePath(); ctx.fill();
+   laneLine(r.cxTop-r.halfTop, r.cxBot-r.halfBot, r, '#22c55e');
+   laneLine(r.cxTop+r.halfTop, r.cxBot+r.halfBot, r, '#22c55e');
+   // detection label
+   ctx.fillStyle='rgba(2,6,23,0.75)'; ctx.fillRect(14,14,250,44);
+   ctx.fillStyle='#86efac'; ctx.font='bold 19px system-ui'; ctx.fillText('✓ Lane Detected',26,42);
+ }
+ function drawUploaded(){
+   ctx.drawImage(uploaded,0,0,W,H);
+   if(showLines){
+     const r={horizon:H*0.42,bottom:H,cxTop:W/2+ (+curveEl.value)*2.2,cxBot:W/2,halfTop:55,halfBot:W*0.36};
+     drawLaneOverlay(r);
+   }
+ }
+ function frame(){
+   if(uploaded) drawUploaded(); else drawRoad();
+   if(playing && !uploaded) t++;
+   statusEl.textContent = showLines ? 'Status: lane lines detected ✓ (simulation)' : 'Status: overlay hidden — turn Lane Lines ON';
+   requestAnimationFrame(frame);
+ }
+ document.getElementById('lanePlay').onclick=()=>{playing=!playing};
+ document.getElementById('laneToggle').onclick=e=>{showLines=!showLines;e.target.textContent='Lane Lines: '+(showLines?'ON':'OFF')};
+ document.getElementById('laneReset').onclick=()=>{uploaded=null;curveEl.value=0};
+ document.getElementById('laneUpload').addEventListener('change',e=>{
+   const f=e.target.files[0]; if(!f) return;
+   const img=new Image(); img.onload=()=>{uploaded=img}; img.src=URL.createObjectURL(f);
+ });
+ frame();
+})();
+</script></body></html>
